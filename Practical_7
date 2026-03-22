@@ -1,0 +1,81 @@
+<html>
+<head>
+    <title>Tribute Page</title>
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+        }
+
+        .nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        .container {
+            background-color: white;
+            width: 60%;
+            margin: 30px auto;
+            padding: 20px;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+        img {
+            width: 200px;
+            margin: 10px 0;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="container">
+        <h1>Dr. A.P.J. Abdul Kalam</h1>
+        <p><i>Missile Man of India</i></p>
+
+        <img src="kalam.png">
+
+        <p>
+            Dr. A.P.J. Abdul Kalam was the former President of India and a great scientist.
+            He played an important role in India's missile and space programs.
+        </p>
+
+        <h3>His Achievements:</h3>
+        <ul>
+            <li>Led India's missile and space programs</li>
+            <li>Developed Agni and Prithvi missiles</li>
+            <li>Inspired millions of students</li>
+        </ul>
+
+        <div class="footer">
+            <p><b>Name:</b> Tanvi Upase</p>
+            <p><b>USN:</b> CS25051</p>
+        </div>
+    </div>
+
+</body>
+</html>
